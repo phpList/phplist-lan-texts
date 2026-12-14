@@ -14,17 +14,17 @@ $strSubscribeTitle      = 'Anmelden bei der Mailingliste';
 $strPleaseSelect        = 'Bitte wählen Sie eine oder mehrere Listen, bei denen Sie sich anmelden wollen';
 $strSubmit              = 'Anmelden bei den ausgewählten Mailinglisten';
 $strNotAvailable        = 'Derzeit sind keine Listen verfügbar';
-$strEnterName           = 'Bitte geben Sie ihren Namen ein';
-$strEnterEmail          = 'Bitte geben Sie ihre E-Mail Adresse ein';
+$strEnterName           = 'Bitte geben Sie Ihren Namen ein';
+$strEnterEmail          = 'Bitte geben Sie Ihre E-Mail Adresse ein';
 $strConfirmEmail        = 'E-Mail bestätigen';
 $strInvalidHostInEmail  = 'Entschuldigung, aber E-Mail an diese Adresse ist unzustellbar. Bitte prüfen Sie Ihre Adresse erneut.';
 $strEnterList           = 'Bitte wählen Sie ein Liste aus, bei der Sie sich anmelden wollen';
 $strPleaseEnter         = 'Bitte geben Sie ein';
 # the thanks message can contain placeholders
-#$strThanks              = 'Liebe/lieber [FIRST NAME], <br/>Danke, dass sie sich für unsere Listen angemeldet haben.';
+#$strThanks              = 'Liebe/lieber [FIRST NAME], <br/>Danke, dass Sie sich für unsere Listen angemeldet haben.';
 $strThanks              = 'Danke für die Anmeldung bei unseren Listen.';
 # the EmailConfirmation message can contain placeholders
-#$strEmailConfirmation   = 'Ihre E-mail [email] ist zu unserem System hinzugefügt worden. Sie bekommen in Kürze eine E-Mail mit der Bestätigung der Listen, für welche sie sich angemeldet haben.';
+#$strEmailConfirmation   = 'Ihre E-mail [email] ist zu unserem System hinzugefügt worden. Sie bekommen in Kürze eine E-Mail mit der Bestätigung der Listen, für welche Sie sich angemeldet haben.';
 $strEmailConfirmation   = 'Sie erhalten in Kürze eine E-Mail mit der Bestätigung der Listen bei denen Sie sich angemeldet haben.';
 $strEmailFailed         = 'Entschuldigung, aber die E-Mail mit der Bestätigungsanfrage wurde nicht versandt, bitte drücken Sie «Aktualisieren» und versuchen Sie es nochmals.';
 $strUnsubscribeTitle    = 'Abmelden von unseren Mailinglisten';
